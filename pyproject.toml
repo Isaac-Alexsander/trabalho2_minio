@@ -1,0 +1,11 @@
+[project]
+name = "trabalho2-minio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.43.4",
+    "delta-spark>=4.2.0",
+    "pyspark>=4.1.1",
+]

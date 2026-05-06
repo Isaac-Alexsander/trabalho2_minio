@@ -1,0 +1,5 @@
+.venv/
+notebooks/jars/
+__pycache__/
+.ipynb_checkpoints/
+*.jar
